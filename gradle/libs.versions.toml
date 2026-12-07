@@ -1,6 +1,6 @@
 [versions]
 assertj = "3.27.7"
-awaitility = "4.3.0"
+awaitility = "4.4.0"
 flyway = "13.13.0"
 kotlin = "2.3.10"
 spring-boot = "4.2.0"
